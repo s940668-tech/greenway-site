@@ -1,0 +1,188 @@
+{
+  "version": "2026.12.10",
+  "updatedAt": "2026-12-10",
+  "portals": [
+    {
+      "name": "台北市",
+      "url": "https://prsweb.tcpd.gov.tw/",
+      "emailAddress": null,
+      "description": "臺北市政府警察局交通違規檢舉專區",
+      "region": "六都與國道"
+    },
+    {
+      "name": "新北市",
+      "url": "https://tvrs.ntpd.gov.tw/",
+      "emailAddress": null,
+      "description": "新北市政府警察局交通違規檢舉系統",
+      "region": "六都與國道"
+    },
+    {
+      "name": "桃園市",
+      "url": "https://tvrweb.typd.gov.tw:3444/",
+      "emailAddress": null,
+      "description": "桃園市政府警察局交通違規檢舉系統",
+      "region": "六都與國道"
+    },
+    {
+      "name": "台中市",
+      "url": "https://tvrweb.police.taichung.gov.tw/",
+      "emailAddress": null,
+      "description": "臺中市政府警察局交通違規檢舉專區",
+      "region": "六都與國道"
+    },
+    {
+      "name": "台南市",
+      "url": "https://tr.tnpd.gov.tw/TrafficMailbox/Index/4b0a8176-a08d-60a4-b25f-cbb95e009897?UnID=aadd29ca-156e-c6ad-fb81-a7b75329ec0c",
+      "emailAddress": null,
+      "description": "臺南市政府警察局交通檢舉信箱",
+      "region": "六都與國道"
+    },
+    {
+      "name": "高雄市",
+      "url": "https://policemail.kcg.gov.tw/Statement.aspx",
+      "emailAddress": null,
+      "description": "高雄市政府警察局交通違規檢舉專區",
+      "region": "六都與國道"
+    },
+    {
+      "name": "國道公路",
+      "url": "https://wos.hpb.gov.tw/",
+      "emailAddress": null,
+      "description": "內政部警政署國道公路警察局線上檢舉",
+      "region": "六都與國道"
+    },
+    {
+      "name": "環保公害陳情",
+      "url": "https://ww3.moenv.gov.tw/PubNuisancePetitionSvc/#/",
+      "emailAddress": null,
+      "description": "環境部公害污染陳情專區（亂丟煙蒂、垃圾、路面污染）",
+      "region": "環保與環境衛生"
+    },
+    {
+      "name": "北市環保局",
+      "url": "https://wris.epib.gov.taipei/",
+      "emailAddress": null,
+      "description": "臺北市環保局違反廢清法檢舉系統（亂丟菸蒂／檢舉獎金，須登入）",
+      "region": "環保與環境衛生"
+    },
+    {
+      "name": "北市 1999 環保",
+      "url": "https://1999.gov.taipei/Front/main",
+      "emailAddress": null,
+      "description": "臺北市 1999 單一陳情系統（免登入即可檢舉環境髒亂／污染）",
+      "region": "環保與環境衛生"
+    },
+    {
+      "name": "基隆市",
+      "url": "https://tptv.klg.gov.tw/reportcase/Index.aspx",
+      "emailAddress": null,
+      "description": "基隆市警察局交通違規檢舉系統",
+      "region": "北部地區"
+    },
+    {
+      "name": "新竹市",
+      "url": "https://tra2.hccp.gov.tw/new/",
+      "emailAddress": null,
+      "description": "新竹市警察局交通違規檢舉系統",
+      "region": "北部地區"
+    },
+    {
+      "name": "新竹縣",
+      "url": "https://traffic.hchpb.gov.tw/",
+      "emailAddress": null,
+      "description": "新竹縣政府警察局民眾檢舉交通違規系統",
+      "region": "北部地區"
+    },
+    {
+      "name": "苗栗縣",
+      "url": "https://trv.mpb.gov.tw/Home/Report",
+      "emailAddress": null,
+      "description": "苗栗縣警察局交通違規檢舉系統",
+      "region": "北部地區"
+    },
+    {
+      "name": "彰化縣",
+      "url": "https://traffic.chpb.gov.tw/ViolatePetition/C005400",
+      "emailAddress": null,
+      "description": "彰化縣警察局交通違規檢舉系統",
+      "region": "中部地區"
+    },
+    {
+      "name": "南投縣",
+      "url": "https://jiaowei.ncpd.gov.tw/",
+      "emailAddress": null,
+      "description": "南投縣政府警察局交通違規線上檢舉系統",
+      "region": "中部地區"
+    },
+    {
+      "name": "雲林縣",
+      "url": "https://trv.ylhpb.gov.tw/",
+      "emailAddress": null,
+      "description": "雲林縣警察局交通違規檢舉專區",
+      "region": "中部地區"
+    },
+    {
+      "name": "嘉義市",
+      "url": "https://trn.ccpb.gov.tw/",
+      "emailAddress": null,
+      "description": "嘉義市政府警察局線上交通違規檢舉系統",
+      "region": "南部地區"
+    },
+    {
+      "name": "嘉義縣",
+      "url": "https://www.cypd.gov.tw/TrafficMailbox/f21e7f75-04e2-082d-d2ae-1d038340ed7b",
+      "emailAddress": null,
+      "description": "嘉義縣警察局交通違規檢舉專區",
+      "region": "南部地區"
+    },
+    {
+      "name": "屏東縣",
+      "url": "https://trafficmailbox.ptpolice.gov.tw/",
+      "emailAddress": null,
+      "description": "屏東縣政府警察局交通違規舉發專區",
+      "region": "南部地區"
+    },
+    {
+      "name": "宜蘭縣",
+      "url": "https://ppl.report.ilcpb.gov.tw/",
+      "emailAddress": null,
+      "description": "宜蘭縣政府警察局交通違規檢舉系統",
+      "region": "東部與離島"
+    },
+    {
+      "name": "花蓮縣",
+      "url": "https://hlpb.twgov.mobi/order/",
+      "emailAddress": null,
+      "description": "花蓮縣警察局交通違規線上檢舉系統",
+      "region": "東部與離島"
+    },
+    {
+      "name": "台東縣",
+      "url": "https://www.ttcpb.gov.tw/chinese/home.jsp?serno=201108090002",
+      "emailAddress": null,
+      "description": "臺東縣警察局交通違規舉發專區",
+      "region": "東部與離島"
+    },
+    {
+      "name": "澎湖縣",
+      "url": "https://www.phpb.gov.tw/home.jsp?id=404",
+      "emailAddress": null,
+      "description": "澎湖縣政府警察局交通違規檢舉信箱",
+      "region": "東部與離島"
+    },
+    {
+      "name": "金門縣",
+      "url": "https://kpb.kinmen.gov.tw/",
+      "emailAddress": "traffic@mail.kpb.gov.tw",
+      "description": "金門縣警察局交通違規檢舉（官方採 Email 信箱受理）",
+      "region": "東部與離島"
+    },
+    {
+      "name": "連江縣",
+      "url": null,
+      "emailAddress": "lj1401@ems.matsu.gov.tw",
+      "description": "連江縣警察局局長信箱（官方無網頁表單，採 Email 受理）",
+      "region": "東部與離島"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>綠行助手 (GreenWay) — 隱私權政策 Privacy Policy</title>
+  <style>
+    :root {
+      --brand: #0f9d58;
+      --brand-dark: #0a705b;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+      }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 32px 20px 60px;
+      line-height: 1.75;
+    }
+    a { color: var(--brand); }
+    h1 { color: var(--brand); border-bottom: 2px solid var(--border); padding-bottom: 12px; margin-top: 8px; }
+    h2 { margin-top: 28px; font-size: 1.2rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; margin: 16px 0; }
+    .meta { color: var(--muted); font-size: 0.9rem; }
+    .nav { font-size: 0.9rem; margin-bottom: 12px; }
+    .nav a { text-decoration: none; margin-right: 12px; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="nav">
+    <a href="./index.html">← 回首頁</a>
+    <a href="./support.html">技術支援 Support</a>
+  </div>
+
+  <h1>綠行助手 (GreenWay) 隱私權政策</h1>
+  <p class="meta">最後更新日期：2026-12-23</p>
+
+  <div class="card">
+    <strong>非政府機關聲明 / Non-Government Affiliation:</strong><br>
+    「綠行助手 (GreenWay)」為獨立開發之個人安全駕駛輔助、行車影像整理與交通法規參考工具，與任何政府機關、內政部警政署、交通部、環境部或各縣市警察局無隸屬或代表關係。
+  </div>
+
+  <h2>1. 資料儲存與處理原則（本機優先）</h2>
+  <ul>
+    <li><strong>本機安全儲存</strong>：您輸入的個人聯絡資訊、案件紀錄、採證照片與短片均儲存於您的 iOS 裝置本機；開發者無法存取或檢視您的資料。</li>
+    <li><strong>零廣告追蹤、絕不販售</strong>：本應用程式不包含任何第三方廣告追蹤 SDK（無 IDFA 追蹤），亦不會收集、販售或分享您的個人資料。</li>
+    <li><strong>預設 100% 離線辨識</strong>：車牌辨識、罰單與警局回信文字解析預設皆透過 Apple 系統內建 Vision 框架於裝置端離線執行。</li>
+    <li><strong>選用雲端視覺分析（須明確授權）</strong>：僅在您於「設定」中主動選擇第三方雲端視覺引擎並明確點擊「同意並啟用」授權彈窗後，才會將單次採證影格透過 HTTPS 加密傳送至您所指定之視覺服務進行分析，且不會附帶個人身分資料，亦不留存於開發者伺服器；您可隨時切回本機離線模式。</li>
+    <li><strong>iCloud 跨裝置同步（選用）</strong>：若您主動開啟 iCloud 同步，資料僅透過 Apple 官方 iCloud 服務在您本人的裝置間同步，開發者無法存取。</li>
+  </ul>
+
+  <h2>2. 系統權限用途說明</h2>
+  <ul>
+    <li><strong>定位（僅限使用 App 期間）</strong>：用於自動帶入採證地點之縣市、行政區與路名，並於前景開啟「行車守護模式」時透過 Apple MapKit 與 CoreLocation 計算與前方科技執法點位之距離。本 App 不會在未授權情況下於背景追蹤位置。</li>
+    <li><strong>相機與麥克風</strong>：用於現場拍攝採證照片或錄製行車違規影片。</li>
+    <li><strong>相簿</strong>：用於選取行車記錄器影片／照片、罰單或警局回信截圖，及將採證檔案儲存至相簿。</li>
+    <li><strong>區域網路</strong>：用於連線行車記錄器 Wi-Fi 熱點直接下載行車影像。</li>
+    <li><strong>通知</strong>：用於在未送出案件接近 7 日法定檢舉期限，或送出案件後提醒查收警局認證信時發送本機推播通知。</li>
+  </ul>
+
+  <h2>3. 官方公開資料來源（Government Open Data）</h2>
+  <ul>
+    <li>交通法規參考：<a href="https://law.moj.gov.tw/" target="_blank" rel="noopener">全國法規資料庫 (law.moj.gov.tw)</a>、<a href="https://www.npa.gov.tw/" target="_blank" rel="noopener">內政部警政署 (npa.gov.tw)</a>、<a href="https://ww3.moenv.gov.tw/" target="_blank" rel="noopener">環境部 (moenv.gov.tw)</a></li>
+    <li>科技執法與測速點位：<a href="https://data.gov.tw/dataset/7320" target="_blank" rel="noopener">政府資料開放平臺 — 測速執法設置點 (data.gov.tw/dataset/7320)</a></li>
+  </ul>
+
+  <h2>4. Privacy Policy (English Summary)</h2>
+  <p>GreenWay is an independent personal driving safety, dashcam organization, and Taiwan traffic regulation reference app. It is not affiliated with any government agency. All user profile details, reports, photos, and videos are stored locally on your device (and optionally synced across your own Apple devices via Apple iCloud if enabled). Vision recognition runs 100% on-device by default using Apple Vision; optional third-party cloud vision engines require your explicit in-app consent before sending any frame. Maps and foreground tech-enforcement distance alerts use Apple MapKit and CoreLocation strictly while using the app. We do not track users, sell personal data, or include advertising SDKs.</p>
+
+  <h2>5. 聯絡方式 / Contact</h2>
+  <p>若您對本隱私權政策有任何疑問或資料刪除協助需求，請造訪 <a href="./support.html">技術支援頁面 (Support)</a>。</p>
+</body>
+</html>

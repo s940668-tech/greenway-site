@@ -1,0 +1,140 @@
+{
+  "version": "2026.12",
+  "effectiveDate": "2026-01-01",
+  "releaseNotes": "2026 最新可線上檢舉項目與微罪須打 110 對照基準版",
+  "laws": [
+    {
+      "title": "闖紅燈",
+      "article": "道路交通管理處罰條例第53條第1項",
+      "fine": "NT$ 1,800 ~ 5,400",
+      "keyPoints": "需清楚拍到紅燈號誌亮起、車輛越過停止線並進入路口之連續過程（機車 1,800 / 汽車 2,700）。",
+      "isOnlineReportable": true
+    },
+    {
+      "title": "紅燈右轉",
+      "article": "道路交通管理處罰條例第53條第2項",
+      "fine": "NT$ 600 ~ 1,800",
+      "keyPoints": "紅燈號誌亮起時，車輛逕自右轉駛入橫向車道。",
+      "isOnlineReportable": true
+    },
+    {
+      "title": "未禮讓行人優先通行",
+      "article": "道路交通管理處罰條例第44條第2項",
+      "fine": "NT$ 1,200 ~ 6,000",
+      "keyPoints": "行人於斑馬線上行走，車輛距離行人不足 3 公尺（約一個車道寬）強行通過，汽車重罰 6,000 元。",
+      "isOnlineReportable": true
+    },
+    {
+      "title": "未依規定使用方向燈",
+      "article": "道路交通管理處罰條例第42條",
+      "fine": "NT$ 1,200 ~ 3,600",
+      "keyPoints": "轉彎、起駛或變換車道時，未依規定全程亮起方向燈至完成動作（建議附連續影片）。",
+      "isOnlineReportable": true
+    },
+    {
+      "title": "跨越雙白實線 / 雙黃實線",
+      "article": "道路交通管理處罰條例第45條第1項第12款",
+      "fine": "NT$ 600 ~ 1,800",
+      "keyPoints": "車輪清楚壓觸或跨越禁止變換車道線（雙白實線）或分向限制線（雙黃實線）。",
+      "isOnlineReportable": true
+    },
+    {
+      "title": "逆向行駛 / 不按遵行方向行駛",
+      "article": "道路交通管理處罰條例第45條第1項第1款",
+      "fine": "NT$ 600 ~ 1,800",
+      "keyPoints": "於單行道逆向、或跨越對向車道超車行駛。",
+      "isOnlineReportable": true
+    },
+    {
+      "title": "危險駕駛 / 惡意逼車 / 蛇行",
+      "article": "道路交通管理處罰條例第43條第1項",
+      "fine": "NT$ 6,000 ~ 36,000",
+      "keyPoints": "蛇行、任意迫近、驟然減速或於車道中暫停（需附完整連續影片）。",
+      "isOnlineReportable": true
+    },
+    {
+      "title": "騎乘機車未戴安全帽",
+      "article": "道路交通管理處罰條例第31條第6項",
+      "fine": "NT$ 500",
+      "keyPoints": "清楚拍到駕駛或後座乘客未戴安全帽及明確車牌號碼。",
+      "isOnlineReportable": true
+    },
+    {
+      "title": "占用身心障礙專用停車位",
+      "article": "道路交通管理處罰條例第56條第1項第10款",
+      "fine": "NT$ 600 ~ 1,200",
+      "keyPoints": "無身心障礙停車證卻停放於身障專用車格，需同時拍到車牌與車格/立牌標誌。",
+      "isOnlineReportable": true
+    },
+    {
+      "title": "不依順行方向停車（逆向停車）",
+      "article": "道路交通管理處罰條例第56條第1項第6款",
+      "fine": "NT$ 600 ~ 1,200",
+      "keyPoints": "車輛停放方向與車道行進方向相反。",
+      "isOnlineReportable": true
+    },
+    {
+      "title": "亂丟煙蒂 / 隨意棄置垃圾",
+      "article": "廢棄物清理法第27條第1款",
+      "fine": "NT$ 1,200 ~ 6,000",
+      "keyPoints": "車輛駕駛或乘客拋棄煙蒂、飲料杯或垃圾於道路。需附連續影片或清晰連拍照片呈現車牌與拋棄瞬間，可向各縣市環保局檢舉。",
+      "isOnlineReportable": true
+    },
+    {
+      "title": "亂吐檳榔汁 / 檳榔渣",
+      "article": "廢棄物清理法第27條第1款",
+      "fine": "NT$ 1,200 ~ 6,000",
+      "keyPoints": "向車外隨地吐檳榔汁渣，依法除罰鍰外還須參加 4 小時戒檳班講習。",
+      "isOnlineReportable": true
+    },
+    {
+      "title": "車輛載運散落廢棄物污染路面",
+      "article": "廢棄物清理法第27條第2款",
+      "fine": "NT$ 1,200 ~ 6,000",
+      "keyPoints": "貨車或工程車未妥善覆蓋導致砂石、廢棄物掉落污染道路環境。",
+      "isOnlineReportable": true
+    },
+    {
+      "title": "紅黃線一般違停 / 騎樓停車",
+      "article": "道路交通管理處罰條例第56條（微罪新制）",
+      "fine": "NT$ 600 ~ 1,200",
+      "keyPoints": "2024年6月新制後不開放民眾線上拍照檢舉。若嚴重阻礙通行，請直接撥打 110 請員警到場舉發拖吊。",
+      "isOnlineReportable": false
+    },
+    {
+      "title": "人行道 / 斑馬線違規臨停",
+      "article": "道路交通管理處罰條例第55條第1項第3款",
+      "fine": "NT$ 300 ~ 600",
+      "keyPoints": "已排除於民眾線上檢舉項目之外，遇到請直接撥打 110 通知警方到場處理。",
+      "isOnlineReportable": false
+    },
+    {
+      "title": "併排臨時停車",
+      "article": "道路交通管理處罰條例第55條第1項第4款",
+      "fine": "NT$ 300 ~ 600",
+      "keyPoints": "已不開放線上拍照檢舉。若造成後方車流堵塞危險，建議直接撥打 110 報案。",
+      "isOnlineReportable": false
+    },
+    {
+      "title": "交岔路口 / 公車站 10 公尺內臨停",
+      "article": "道路交通管理處罰條例第55條第1項第2款",
+      "fine": "NT$ 300 ~ 600",
+      "keyPoints": "屬於 1,200 元以下微罪，不開放民眾線上檢舉，須由員警現場攔停舉發。",
+      "isOnlineReportable": false
+    },
+    {
+      "title": "機車騎士手持電話通話",
+      "article": "道路交通管理處罰條例第31條之1",
+      "fine": "NT$ 1,000",
+      "keyPoints": "新制已移除民眾線上檢舉權限，僅限員警當場攔檢開罰。",
+      "isOnlineReportable": false
+    },
+    {
+      "title": "行駛中吸菸影響他人",
+      "article": "道路交通管理處罰條例第31條之1第3項",
+      "fine": "NT$ 600",
+      "keyPoints": "新制已不開放民眾線上檢舉，須由警方當場取締。",
+      "isOnlineReportable": false
+    }
+  ]
+}
